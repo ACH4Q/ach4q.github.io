@@ -11,7 +11,6 @@ draft: false
 
 Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.
 
-I didn’t.
 
 So this post is just me explaining **Kerberoasting** the way I wish someone explained it to me the first time: simple, no fluff, and with a clear picture of *why* it works.
 
