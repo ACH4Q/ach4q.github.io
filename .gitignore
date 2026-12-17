@@ -3,7 +3,7 @@
 vendor
 Gemfile.lock
 
-# Jekyll cache
+# Jekyll cache / local build output
 .jekyll-cache
 .jekyll-metadata
 _site
@@ -24,4 +24,3 @@ package-lock.json
 
 # Misc
 _sass/vendors
-assets/js/dist
