@@ -16,7 +16,7 @@ timezone: Africa/Casablanca
 
 title: ACH4Q # the main title
 
-tagline: Labs, breaks, and notes from the path # it will display as the subtitle
+tagline: Labs · breaks · notes
 
 description: >- # used by seo meta and the atom feed
   Cybersecurity notes from Achaq Mohammed Amine — Active Directory, web, Windows, and hands-on labs.
@@ -212,6 +212,20 @@ exclude:
   - purgecss.js
   - "*.config.js"
   - "package*.json"
+  # Published static snapshot for legacy GitHub Pages (built HTML)
+  - about
+  - archives
+  - categories
+  - tags
+  - posts
+  - 404.html
+  - feed.xml
+  - robots.txt
+  - sitemap.xml
+  - app.min.js
+  - sw.min.js
+  - index.liquid.html
+  - vendor
 
 jekyll-archives:
   enabled: [categories, tags]

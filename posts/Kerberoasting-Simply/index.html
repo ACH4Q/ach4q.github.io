@@ -28,10 +28,10 @@
   <!-- Begin Jekyll SEO tag v2.9.1 -->
 <meta name="generator" content="Jekyll v4.4.1" />
 <meta property="og:title" content="Kerberoasting, Simply" />
-<meta name="author" content="ACH4Q" />
+<meta name="author" content="Achaq Mohammed Amine" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="Kerberoasting, Simply" />
-<meta name="twitter:description" property="og:description" content="Kerberoasting, Simply" />
+<meta name="description" content="Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them." />
+<meta name="twitter:description" property="og:description" content="Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them." />
 <link rel="canonical" href="https://ach4q.github.io/posts/Kerberoasting-Simply/" />
 <meta property="og:url" content="https://ach4q.github.io/posts/Kerberoasting-Simply/" />
 <meta property="og:site_name" content="ACH4Q" />
@@ -42,9 +42,9 @@
       <meta property="twitter:image" content="https://ach4q.github.io/assets/fotor_2023-2-13_13_51_5.jpg" />
 <meta name="twitter:title" content="Kerberoasting, Simply" />
 <meta name="twitter:site" content="@" />
-<meta name="twitter:creator" content="@ACH4Q" />
+<meta name="twitter:creator" content="@Achaq Mohammed Amine" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"ACH4Q"},"dateModified":"2026-12-17T19:11:06+00:00","datePublished":"2026-12-17T18:00:00+00:00","description":"Kerberoasting, Simply","headline":"Kerberoasting, Simply","mainEntityOfPage":{"@type":"WebPage","@id":"https://ach4q.github.io/posts/Kerberoasting-Simply/"},"url":"https://ach4q.github.io/posts/Kerberoasting-Simply/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Achaq Mohammed Amine","url":"https://github.com/ACH4Q"},"dateModified":"2026-12-17T19:11:06+00:00","datePublished":"2026-12-17T18:00:00+00:00","description":"Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.","headline":"Kerberoasting, Simply","mainEntityOfPage":{"@type":"WebPage","@id":"https://ach4q.github.io/posts/Kerberoasting-Simply/"},"url":"https://ach4q.github.io/posts/Kerberoasting-Simply/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -252,7 +252,7 @@
     <a href="/" id="avatar" class="rounded-circle"><img src="https://github.com/ACH4Q.png" width="112" height="112" alt="avatar" onerror="this.style.display='none'"></a>
 
     <a class="site-title d-block" href="/">ACH4Q</a>
-    <p class="site-subtitle fst-italic mb-0">Labs, breaks, and notes from the path</p>
+    <p class="site-subtitle fst-italic mb-0">Labs · breaks · notes</p>
   </header>
   <!-- .profile-wrapper -->
 
@@ -935,7 +935,7 @@
           <em>
             
               
-                
+                <a href="https://github.com/ACH4Q">Achaq Mohammed Amine</a>
                 
               
             
@@ -967,7 +967,7 @@
   class="readtime"
   data-bs-toggle="tooltip"
   data-bs-placement="bottom"
-  title="586 words"
+  title="584 words"
 >
   <em>3 min</em> read</span>
 
@@ -999,9 +999,7 @@
   
 
   <div class="content">
-    <h1 id="kerberoasting-simply">Kerberoasting, Simply</h1>
-
-<p>Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.</p>
+    <p>Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.</p>
 
 <p>So this post is just me explaining <strong>Kerberoasting</strong> the way I wish someone explained it to me the first time: simple, no fluff, and with a clear picture of <em>why</em> it works.</p>
 
@@ -1025,7 +1023,7 @@
 
 <p>You’re not “hacking the DC live” in a fancy way. You’re abusing a normal Kerberos feature, then doing the hard work offline.</p>
 
-<p><a href="/../assets/images/kerberoasting/kerberoasting-steps.jpg" class="popup img-link shimmer"><img src="/../assets/images/kerberoasting/kerberoasting-steps.jpg" alt="Kerberoasting in 4 steps" loading="lazy"></a></p>
+<p><a href="/assets/images/kerberoasting/kerberoasting-steps.jpg" class="popup img-link shimmer"><img src="/assets/images/kerberoasting/kerberoasting-steps.jpg" alt="Kerberoasting in 4 steps" loading="lazy"></a></p>
 
 <h2 id="what-happens-under-the-hood-still-simple"><span class="me-2">What happens under the hood (still simple)</span><a href="#what-happens-under-the-hood-still-simple" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 
@@ -1037,7 +1035,7 @@
   <li>If that password is weak… offline cracking becomes realistic.</li>
 </ol>
 
-<p><a href="/../assets/images/kerberoasting/kerberoasting-tgs-flow.jpg" class="popup img-link shimmer"><img src="/../assets/images/kerberoasting/kerberoasting-tgs-flow.jpg" alt="TGS flow for Kerberoasting" loading="lazy"></a></p>
+<p><a href="/assets/images/kerberoasting/kerberoasting-tgs-flow.jpg" class="popup img-link shimmer"><img src="/assets/images/kerberoasting/kerberoasting-tgs-flow.jpg" alt="TGS flow for Kerberoasting" loading="lazy"></a></p>
 
 <p>That’s the whole “aha” moment for me:</p>
 
@@ -1064,7 +1062,7 @@ it can also become a password cracking target.</p>
 
 <p>Not every SPN account is roastable in a useful way. The attack becomes interesting when the password behind that service account is guessable.</p>
 
-<p><a href="/../assets/images/kerberoasting/kerberoasting-defenses.jpg" class="popup img-link shimmer"><img src="/../assets/images/kerberoasting/kerberoasting-defenses.jpg" alt="Hard to roast vs easy to roast" loading="lazy"></a></p>
+<p><a href="/assets/images/kerberoasting/kerberoasting-defenses.jpg" class="popup img-link shimmer"><img src="/assets/images/kerberoasting/kerberoasting-defenses.jpg" alt="Hard to roast vs easy to roast" loading="lazy"></a></p>
 
 <h2 id="how-i-think-about-fixing-it"><span class="me-2">How I think about fixing it</span><a href="#how-i-think-about-fixing-it" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 

@@ -7,10 +7,7 @@ tags: ["Active Directory", "Kerberos", "Pentesting", "Windows"]
 draft: false
 ---
 
-# Kerberoasting, Simply
-
 Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.
-
 
 So this post is just me explaining **Kerberoasting** the way I wish someone explained it to me the first time: simple, no fluff, and with a clear picture of *why* it works.
 
@@ -32,7 +29,7 @@ Kerberoasting is basically:
 
 You’re not “hacking the DC live” in a fancy way. You’re abusing a normal Kerberos feature, then doing the hard work offline.
 
-![Kerberoasting in 4 steps](../assets/images/kerberoasting/kerberoasting-steps.jpg)
+![Kerberoasting in 4 steps](/assets/images/kerberoasting/kerberoasting-steps.jpg)
 
 ## What happens under the hood (still simple)
 
@@ -42,7 +39,7 @@ You’re not “hacking the DC live” in a fancy way. You’re abusing a normal
 4. The DC gives you a ticket. That ticket is encrypted with something derived from the **service account’s password**.
 5. If that password is weak… offline cracking becomes realistic.
 
-![TGS flow for Kerberoasting](../assets/images/kerberoasting/kerberoasting-tgs-flow.jpg)
+![TGS flow for Kerberoasting](/assets/images/kerberoasting/kerberoasting-tgs-flow.jpg)
 
 That’s the whole “aha” moment for me:
 
@@ -65,7 +62,7 @@ From a defender view, that means:
 
 Not every SPN account is roastable in a useful way. The attack becomes interesting when the password behind that service account is guessable.
 
-![Hard to roast vs easy to roast](../assets/images/kerberoasting/kerberoasting-defenses.jpg)
+![Hard to roast vs easy to roast](/assets/images/kerberoasting/kerberoasting-defenses.jpg)
 
 ## How I think about fixing it
 

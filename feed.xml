@@ -4,7 +4,7 @@
   <id>https://ach4q.github.io/</id>
   <title>ACH4Q</title>
   <subtitle>Cybersecurity notes from Achaq Mohammed Amine — Active Directory, web, Windows, and hands-on labs.</subtitle>
-  <updated>2026-12-17T19:16:38+00:00</updated>
+  <updated>2026-12-17T19:20:40+00:00</updated>
   <author>
     <name>Achaq Mohammed Amine</name>
     <uri>https://ach4q.github.io/</uri>
@@ -36,7 +36,7 @@
     
   
 
-  <summary>Kerberoasting, Simply  Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.  So this post is just me explaining Kerberoasting the way I wish someone explained it to me the first time: simple, no fluff, and with a clear picture of why it works.  First: what are we even roasting?  In AD, a lot of...</summary>
+  <summary>Active Directory can feel huge when you start. Kerberos tickets, SPNs, service accounts… people throw these words around like everyone already knows them.  So this post is just me explaining Kerberoasting the way I wish someone explained it to me the first time: simple, no fluff, and with a clear picture of why it works.  First: what are we even roasting?  In AD, a lot of services (SQL, HTTP, s...</summary>
 
   </entry>
 
