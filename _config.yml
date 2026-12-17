@@ -212,12 +212,9 @@ exclude:
   - purgecss.js
   - "*.config.js"
   - "package*.json"
-  # Published static snapshot for legacy GitHub Pages (built HTML)
-  - about
-  - archives
-  - categories
-  - tags
-  - posts
+  # Do NOT exclude bare names like "categories"/"tags"/"archives" —
+  # Jekyll also drops Chirpy's matching theme layouts (blank tab pages).
+  # publish-static.sh removes snapshot dirs before each build instead.
   - 404.html
   - feed.xml
   - robots.txt

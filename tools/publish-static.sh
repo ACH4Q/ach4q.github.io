@@ -6,13 +6,25 @@ cd "$(dirname "$0")/.."
 # Liquid home must exist for Jekyll; published index.html is HTML.
 cp -f index.liquid.html index.html
 
-rm -rf _site
+# Remove previous snapshot dirs so they aren't ingested as source pages,
+# and so exclude never has to list "categories"/"tags"/"archives" (that
+# breaks Chirpy theme layouts with the same names).
+rm -rf _site about categories tags archives posts
+
 bundle exec jekyll b -d _site
+
+# Sanity: tab pages must be real HTML, not empty stubs
+for page in categories tags archives about; do
+  size=$(wc -c <"_site/${page}/index.html")
+  if [ "$size" -lt 1000 ]; then
+    echo "error: _site/${page}/index.html looks empty (${size} bytes)" >&2
+    exit 1
+  fi
+done
 
 cp -a _site/assets/. assets/
 cp -f _site/index.html index.html
 cp -f _site/{feed.xml,robots.txt,sitemap.xml,404.html,app.min.js,sw.min.js} .
-rm -rf about categories tags archives posts
 cp -a _site/about about
 cp -a _site/categories categories
 cp -a _site/tags tags
