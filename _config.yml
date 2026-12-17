@@ -9,40 +9,37 @@ theme: jekyll-theme-chirpy
 lang: en
 
 # Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
-timezone:
+timezone: Africa/Casablanca
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
 title: ACH4Q # the main title
 
-tagline: Sharing My Thoughts # it will display as the subtitle
+tagline: Labs, breaks, and notes from the path # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  My Own Blog For tracking my Progress
+  Cybersecurity notes from Achaq Mohammed Amine — Active Directory, web, Windows, and hands-on labs.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://ach4q.github.io"
 
 github:
-  username: "ach4q" # change to your GitHub username
+  username: ACH4Q
 
 twitter:
-  username: twitter_username # change to your Twitter username
+  username: # no X/Twitter account
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: achaq mohammed amine
-  email: achaqmohammedamine1@gmail.com # change to your email address
+  name: Achaq Mohammed Amine
+  email: achaqmohammedamine1@gmail.com
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/ACH4Q # change to your GitHub homepage
-    # Uncomment below to add more social links
-    # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://github.com/ACH4Q
+    - https://www.linkedin.com/in/ach4q
 
 # Site Verification Settings
 webmaster_verifications:
@@ -98,11 +95,11 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: https://tryhackme-images.s3.amazonaws.com/user-avatars/8a15249274f74c0ad12aa686002b0ea9.jpg
+avatar: https://github.com/ACH4Q.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: /assets/assets/fotor_2023-2-13_13_51_5.jpg
+social_preview_image: /assets/fotor_2023-2-13_13_51_5.jpg
 
 # boolean type, the global switch for TOC in posts.
 toc: true
