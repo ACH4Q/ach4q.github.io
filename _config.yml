@@ -226,6 +226,11 @@ exclude:
   - sw.min.js
   - index.liquid.html
   - vendor
+  - assets/css
+  - assets/js/dist
+  - assets/js/data/search.json
+  - assets/js/data/swconf.js
+  - assets/img/favicons
 
 jekyll-archives:
   enabled: [categories, tags]

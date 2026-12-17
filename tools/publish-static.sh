@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Rebuild Chirpy and refresh the static snapshot used by legacy GitHub Pages.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+# Liquid home must exist for Jekyll; published index.html is HTML.
+cp -f index.liquid.html index.html
+
+rm -rf _site
+bundle exec jekyll b -d _site
+
+cp -a _site/assets/. assets/
+cp -f _site/index.html index.html
+cp -f _site/{feed.xml,robots.txt,sitemap.xml,404.html,app.min.js,sw.min.js} .
+rm -rf about categories tags archives posts
+cp -a _site/about about
+cp -a _site/categories categories
+cp -a _site/tags tags
+cp -a _site/archives archives
+cp -a _site/posts posts
+
+printf '%s\n' '---' 'layout: home' '# Index page' '---' > index.liquid.html
+echo "Static snapshot refreshed."
