@@ -10,6 +10,18 @@ Cybersecurity notes: Active Directory, Windows, web, labs, and project writeups.
 
 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) theme on GitHub Pages.
 
+## Important: Pages source
+
+Prefer **Settings → Pages → Source → GitHub Actions** (workflow: `.github/workflows/pages-deploy.yml`).
+
+If source is still **Deploy from a branch**, the repo includes a built static snapshot so the site stays usable. After switching to Actions, restore the liquid home page:
+
+```bash
+cp index.liquid.html index.html
+```
+
+Then push; Actions will rebuild from `_posts/` / `_config.yml`.
+
 ## Local run
 
 ```bash
