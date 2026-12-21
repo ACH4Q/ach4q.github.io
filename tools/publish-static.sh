@@ -11,7 +11,7 @@ cp -f index.liquid.html index.html
 # breaks Chirpy theme layouts with the same names).
 rm -rf _site about categories tags archives posts
 
-bundle exec jekyll b -d _site
+bundle exec jekyll b -d _site --future
 
 # Sanity: tab pages must be real HTML, not empty stubs
 for page in categories tags archives about; do

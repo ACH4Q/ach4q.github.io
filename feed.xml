@@ -4,7 +4,7 @@
   <id>https://ach4q.github.io/</id>
   <title>ACH4Q</title>
   <subtitle>Cybersecurity notes from Achaq Mohammed Amine — Active Directory, web, Windows, and hands-on labs.</subtitle>
-  <updated>2026-12-21T10:51:02+00:00</updated>
+  <updated>2026-12-21T10:51:11+00:00</updated>
   <author>
     <name>Achaq Mohammed Amine</name>
     <uri>https://ach4q.github.io/</uri>
@@ -17,6 +17,28 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>SSRF, Simply</title>
+    <link href="https://ach4q.github.io/posts/SSRF-Simply/" rel="alternate" type="text/html" title="SSRF, Simply" />
+    <published>2026-12-21T10:00:00+00:00</published>
+  
+    <updated>2026-12-21T10:00:00+00:00</updated>
+  
+    <id>https://ach4q.github.io/posts/SSRF-Simply/</id>
+    <content type="text/html" src="https://ach4q.github.io/posts/SSRF-Simply/" />
+    <author>
+      <name>ACH4Q</name>
+    </author>
+
+  
+    
+  
+
+  <summary>Active Directory has tickets. Web apps have something quieter and just as dangerous when it goes wrong:  the server fetching a URL for you.  That’s SSRF — Server-Side Request Forgery. Same vibe as my Kerberoasting post: simple words, clear picture, no tool dump.  One sentence  SSRF is when a web app can be tricked into requesting an external IP — or localhost / internal stuff — on the attacker’...</summary>
+
+  </entry>
 
   
   <entry>

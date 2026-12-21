@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "SSRF, Simply"
-date: 2026-12-21 12:00:00 +0000
+date: 2026-12-21 10:00:00 +0000
 author: "ACH4Q"
 tags: ["Web", "SSRF", "Pentesting", "OWASP"]
 draft: false
