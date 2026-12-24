@@ -4,7 +4,7 @@
   <id>https://ach4q.github.io/</id>
   <title>ACH4Q</title>
   <subtitle>Cybersecurity notes from Achaq Mohammed Amine — Active Directory, web, Windows, and hands-on labs.</subtitle>
-  <updated>2026-12-24T15:41:14+00:00</updated>
+  <updated>2026-12-24T15:48:23+00:00</updated>
   <author>
     <name>Achaq Mohammed Amine</name>
     <uri>https://ach4q.github.io/</uri>
@@ -17,6 +17,28 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>DLLs and Pentest, Simply</title>
+    <link href="https://ach4q.github.io/posts/DLLs-and-Pentest-Simply/" rel="alternate" type="text/html" title="DLLs and Pentest, Simply" />
+    <published>2026-12-24T15:45:00+00:00</published>
+  
+    <updated>2026-12-24T15:45:00+00:00</updated>
+  
+    <id>https://ach4q.github.io/posts/DLLs-and-Pentest-Simply/</id>
+    <content type="text/html" src="https://ach4q.github.io/posts/DLLs-and-Pentest-Simply/" />
+    <author>
+      <name>ACH4Q</name>
+    </author>
+
+  
+    
+  
+
+  <summary>How the developer picture of a Windows DLL becomes a pentest question: which library entered the process, who could influence that load, and what the process can do.</summary>
+
+  </entry>
 
   
   <entry>
@@ -103,28 +125,6 @@
   
 
   <summary>Part 1: The Quantum Revolution - How a New Reality Threatens Our Digital World  The Quantum Revolution  Welcome to Part 1 of the collision between Cybersecurity and Quantum Computing. Before we go through the future of digital defense, we must first understand the nature of the threat. That threat was born from a realm of physics so bizarre. For decades, our digital lives have been protected by...</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>A Deep Dive into Web Scraping and Metadata Analysis</title>
-    <link href="https://ach4q.github.io/posts/Arachnida/" rel="alternate" type="text/html" title="A Deep Dive into Web Scraping and Metadata Analysis" />
-    <published>2025-10-20T00:00:00+01:00</published>
-  
-    <updated>2025-10-22T17:54:53+01:00</updated>
-  
-    <id>https://ach4q.github.io/posts/Arachnida/</id>
-    <content type="text/html" src="https://ach4q.github.io/posts/Arachnida/" />
-    <author>
-      <name>ACH4Q</name>
-    </author>
-
-  
-    
-  
-
-  <summary>Building Arachnida: A Deep Dive into Web Scraping and Metadata Analysis  In the world of cybersecurity, our mantra is that data is everywhere. Every action we take online, every photo we share, and every website we build leaves a digital footprint. Understanding how to gather and interpret this data is a foundational skill, whether you’re performing Open-Source Intelligence (OSINT) reconnaissan...</summary>
 
   </entry>
 

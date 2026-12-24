@@ -174,3 +174,5 @@ Remember the split:
 > the file on disk, the load into the process, the function export, the dependencies behind it.
 
 If you write Windows software, learn that chain before you learn any attack name that uses the word DLL. Most real bugs here start as a normal developer problem: wrong build, wrong folder, missing dependency, or a library loaded by a name that was too vague.
+
+The pentest side of the same picture is in [DLLs and Pentest, Simply](/posts/DLLs-and-Pentest-Simply/).
