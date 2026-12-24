@@ -8,8 +8,8 @@ description: >-
   Notes on reading vulnerability output without turning a report into a screenshot dump.
 tags: ["Pentesting", "Vulnerability Scanning", "Cybersecurity"]
 image:
-  path: /assets/images/findings/finding-steps.jpg
-  alt: Four checks that turn a scan signal into a finding
+  path: /assets/images/findings/finding-cover.jpg
+  alt: A Scan Is Not a Finding — Signal, Scope, Proof, Owner
 draft: false
 ---
 
@@ -30,6 +30,8 @@ A scanner produces a **signal**.
 A finding is a signal you placed **in scope**, checked with **proof**, and handed to an **owner**.
 
 Until those three things exist, you have scanner output. You can keep it. You should not send it yet.
+
+![Four checks from signal to finding](/assets/images/findings/finding-steps.jpg)
 
 ## What the scanner is actually good at
 
