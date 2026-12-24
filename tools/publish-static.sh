@@ -11,7 +11,7 @@ cp -f index.liquid.html index.html
 # breaks Chirpy theme layouts with the same names).
 rm -rf _site about categories tags archives posts
 
-bundle exec jekyll b -d _site --future
+JEKYLL_ENV=production bundle exec jekyll b -d _site --future
 
 # Browsers only replace a service worker when sw.min.js changes.
 # skipWaiting lets the new worker take over and drop the old offline cache.
