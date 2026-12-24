@@ -4,7 +4,7 @@
   <id>https://ach4q.github.io/</id>
   <title>ACH4Q</title>
   <subtitle>Cybersecurity notes from Achaq Mohammed Amine — Active Directory, web, Windows, and hands-on labs.</subtitle>
-  <updated>2026-12-24T15:34:42+00:00</updated>
+  <updated>2026-12-24T15:36:06+00:00</updated>
   <author>
     <name>Achaq Mohammed Amine</name>
     <uri>https://ach4q.github.io/</uri>
@@ -17,28 +17,6 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
-
-  
-  <entry>
-    <title>A Scan Is Not a Finding</title>
-    <link href="https://ach4q.github.io/posts/A-Scan-Is-Not-a-Finding/" rel="alternate" type="text/html" title="A Scan Is Not a Finding" />
-    <published>2026-12-24T15:00:00+00:00</published>
-  
-    <updated>2026-12-24T15:00:00+00:00</updated>
-  
-    <id>https://ach4q.github.io/posts/A-Scan-Is-Not-a-Finding/</id>
-    <content type="text/html" src="https://ach4q.github.io/posts/A-Scan-Is-Not-a-Finding/" />
-    <author>
-      <name>ACH4Q</name>
-    </author>
-
-  
-    
-  
-
-  <summary>A scanner produces a signal. A finding needs scope, proof, and an owner. Notes on reading vulnerability output without turning a report into a screenshot dump.</summary>
-
-  </entry>
 
   
   <entry>
@@ -125,6 +103,28 @@
   
 
   <summary>Building Arachnida: A Deep Dive into Web Scraping and Metadata Analysis  In the world of cybersecurity, our mantra is that data is everywhere. Every action we take online, every photo we share, and every website we build leaves a digital footprint. Understanding how to gather and interpret this data is a foundational skill, whether you’re performing Open-Source Intelligence (OSINT) reconnaissan...</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>The Reality of Anti-cheats</title>
+    <link href="https://ach4q.github.io/posts/anti-cheats/" rel="alternate" type="text/html" title="The Reality of Anti-cheats" />
+    <published>2025-08-01T00:00:00+01:00</published>
+  
+    <updated>2025-08-07T20:29:17+01:00</updated>
+  
+    <id>https://ach4q.github.io/posts/anti-cheats/</id>
+    <content type="text/html" src="https://ach4q.github.io/posts/anti-cheats/" />
+    <author>
+      <name>ACH4Q</name>
+    </author>
+
+  
+    
+  
+
+  <summary>Rootkits in Disguise? The Truth About Kernel Anti-Cheat Software  The Double-Edged Sword of Anti-Cheat Systems  We all love video game whether  its valorant or  League of Legends, or the punishing world of Elden Ring. And let’s be honest, who hasn’t at least thought about hacking a game to get infinite resources or god like powers? But ding din anti-cheat systems are waiting for you.  So, I ask...</summary>
 
   </entry>
 
