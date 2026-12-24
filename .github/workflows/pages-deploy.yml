@@ -50,6 +50,11 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
+      - name: Refresh cached service workers
+        run: |
+          sw="_site${{ steps.pages.outputs.base_path }}/sw.min.js"
+          printf '\n/* refresh-2026-12-24 */\nself.addEventListener("install",()=>self.skipWaiting());\nself.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));\n' >> "$sw"
+
       - name: Test site
         run: |
           bundle exec htmlproofer _site \

@@ -13,6 +13,10 @@ rm -rf _site about categories tags archives posts
 
 bundle exec jekyll b -d _site --future
 
+# Browsers only replace a service worker when sw.min.js changes.
+# skipWaiting lets the new worker take over and drop the old offline cache.
+printf '\n/* refresh-2026-12-24 */\nself.addEventListener("install",()=>self.skipWaiting());\nself.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));\n' >> _site/sw.min.js
+
 # Sanity: tab pages must be real HTML, not empty stubs
 for page in categories tags archives about; do
   size=$(wc -c <"_site/${page}/index.html")
